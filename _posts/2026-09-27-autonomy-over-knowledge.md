@@ -7,7 +7,7 @@ date: 2026-09-27 16:20:00 +0400
 categories: blog opinion
 ---
 
-When it comes to "what's more importatnt in life?" type of questions,
+When it comes to "what's more important in life?" type of questions,
 many parents tell their kids it is the knowledge that they should have in
 order to live a better future life. That's why education is a profitable
 business model: people are willing to put their kids through this
