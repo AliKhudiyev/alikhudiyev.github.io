@@ -4,7 +4,7 @@ author:
 - Ali Khudiyev
 title: Omnifaction
 date: 2026-10-14 17:30:00 +0400
-categories: blog opinion
+categories: blog 暇-philosophy opinion
 ---
 
 Have you ever thought about the things you truly possess in your life?

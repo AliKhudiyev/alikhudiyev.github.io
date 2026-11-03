@@ -70,7 +70,7 @@ the feeling of hopelessness knocks your door again. Here's what needs to
 happen in this case: you should keep drawing even though you haven't
 found any joy doing it. You should keep drawing so many pictures until
 the point you feel like *all you need to do right now is to stop drawing
-because you are $\propto$`<!-- -->`{=html}99.999999...% sure that you
+because you are $\sim$99.999999...% sure that you
 hate it*. Even though you may not know what is the next thing that you'd
 try, even the act of stopping to draw one more thing would bring joy to
 your life for a moment. If you get depressed afterwards because you find
