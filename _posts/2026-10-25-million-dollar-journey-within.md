@@ -4,7 +4,7 @@ author:
 - Ali Khudiyev
 title: The Million-Dollar Journey Within
 date: 2026-10-25 18:00:00 +0400
-categories: blog mindset opinion fun
+categories: blog mindset opinion 暇-philosophy
 ---
 
 Have you ever had million dollars? This blog post is being written by a
